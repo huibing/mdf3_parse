@@ -1,8 +1,12 @@
 # mdf3_parse
 
+[![crates.io](https://img.shields.io/crates/v/mdf3_parse.svg)](https://crates.io/crates/mdf3_parse)
+[![docs.rs](https://docs.rs/mdf3_parse/badge.svg)](https://docs.rs/mdf3_parse)
+[![license](https://img.shields.io/crates/l/mdf3_parse.svg)](#许可)
+
 Rust 实现的 **MDF 3.x**（ASAM MDF 3.00 / 3.10 / 3.20 / 3.30）测量文件读取库。
 
-读取 API 与同目录的 MDF 4 读取器 [`mf4_parse`](../mf4_rust) 保持一致：把
+读取 API 与 MDF 4 读取器 [`mf4_parse`](https://github.com/huibing/mf4_rust) 保持一致：把
 `Mf4Wrapper` 换成 `Mdf3Wrapper`，其余方法名、参数与返回类型都相同。
 
 MDF 3 比 MDF 4 简单得多：没有压缩、没有 DL/DZ 数据块链、没有变长信号数据
@@ -23,7 +27,7 @@ MDF 3 比 MDF 4 简单得多：没有压缩、没有 DL/DZ 数据块链、没有
 
 ```toml
 [dependencies]
-mdf3_parse = { path = "../mdf3" }
+mdf3_parse = "0.1"
 ```
 
 ```rust

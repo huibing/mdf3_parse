@@ -1,12 +1,12 @@
 [package]
 name = "mdf3_parse"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 rust-version = "1.75"
 description = "Reader for MDF 3.x (ASAM MDF version 3) measurement data files"
 documentation = "https://docs.rs/mdf3_parse"
-repository = "https://github.com/huibing/mdf3"
-homepage = "https://github.com/huibing/mdf3"
+repository = "https://github.com/huibing/mdf3_parse"
+homepage = "https://github.com/huibing/mdf3_parse"
 readme = "README.md"
 license = "MIT"
 keywords = ["mdf", "mdf3", "asam", "measurement", "automotive"]
