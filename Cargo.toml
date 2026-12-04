@@ -1,0 +1,38 @@
+[package]
+name = "mdf3_parse"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+description = "Reader for MDF 3.x (ASAM MDF version 3) measurement data files"
+documentation = "https://docs.rs/mdf3_parse"
+repository = "https://github.com/huibing/mdf3"
+homepage = "https://github.com/huibing/mdf3"
+readme = "README.md"
+license = "MIT"
+keywords = ["mdf", "mdf3", "asam", "measurement", "automotive"]
+categories = ["parser-implementations", "encoding", "science"]
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[lib]
+name = "mdf3_parse"
+path = "src/lib.rs"
+
+[[bin]]
+name = "mdf3_parse_cli"
+path = "src/main.rs"
+
+[dependencies]
+byteorder = "1.5.0"
+indexmap = "2.2.5"
+chrono = "0.4.35"
+lru = "0.16.3"
+evalexpr = "11.3.0"
+memmap2 = "0.9.7"
+
+[dev-dependencies]
+rstest = "0.18.2"
+serde_json = "1.0"
+
+[profile.release]
+debug = true

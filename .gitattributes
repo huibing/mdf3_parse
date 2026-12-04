@@ -1,0 +1,5 @@
+# Normalise line endings: keep sources LF, treat measurement files as binary.
+* text=auto eol=lf
+
+*.mdf binary
+*.dat binary

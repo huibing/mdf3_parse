@@ -1,0 +1,1141 @@
+{
+ "generator": "asammdf 8.8.35",
+ "files": [
+  {
+   "file": "basic_330.mdf",
+   "version": "3.30",
+   "groups": [
+    {
+     "index": 0,
+     "cycles": 5,
+     "comment": "basic fixture",
+     "master_name": "time",
+     "master": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4
+     ],
+     "channels": [
+      {
+       "name": "temp",
+       "unit": "degC",
+       "comment": "coolant temperature",
+       "kind": "float",
+       "samples": [
+        20.0,
+        20.5,
+        21.0,
+        21.5,
+        22.0
+       ],
+       "raw": [
+        20.0,
+        20.5,
+        21.0,
+        21.5,
+        22.0
+       ]
+      },
+      {
+       "name": "pressure",
+       "unit": "hPa",
+       "comment": "",
+       "kind": "float",
+       "samples": [
+        1013.0,
+        1013.5,
+        1014.0,
+        1014.5,
+        1015.0
+       ],
+       "raw": [
+        1013.0,
+        1013.5,
+        1014.0,
+        1014.5,
+        1015.0
+       ]
+      },
+      {
+       "name": "counter",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "raw": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "name": "state",
+       "unit": "",
+       "comment": "",
+       "kind": "text",
+       "samples": [
+        "off",
+        "on",
+        "invalid",
+        "on",
+        "off"
+       ],
+       "raw": [
+        0,
+        1,
+        2,
+        1,
+        0
+       ]
+      },
+      {
+       "name": "scaled",
+       "unit": "V",
+       "comment": "",
+       "kind": "float",
+       "samples": [
+        -1.0,
+        0.25,
+        1.5,
+        2.75,
+        4.0
+       ],
+       "raw": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+       ]
+      }
+     ]
+    }
+   ],
+   "start_time_ns": 315532800000000000,
+   "author": "huibing"
+  },
+  {
+   "file": "types_330.mdf",
+   "version": "3.30",
+   "groups": [
+    {
+     "index": 0,
+     "cycles": 4,
+     "comment": "one channel per data type",
+     "master_name": "time",
+     "master": [
+      0.0,
+      0.25,
+      0.5,
+      0.75
+     ],
+     "channels": [
+      {
+       "name": "u8",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        0,
+        255,
+        1,
+        128
+       ],
+       "raw": [
+        0,
+        255,
+        1,
+        128
+       ]
+      },
+      {
+       "name": "i8",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        -128,
+        127,
+        -1,
+        0
+       ],
+       "raw": [
+        -128,
+        127,
+        -1,
+        0
+       ]
+      },
+      {
+       "name": "u16",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        0,
+        1,
+        65535,
+        4242
+       ],
+       "raw": [
+        0,
+        1,
+        65535,
+        4242
+       ]
+      },
+      {
+       "name": "i16",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        -32768,
+        32767,
+        -1,
+        0
+       ],
+       "raw": [
+        -32768,
+        32767,
+        -1,
+        0
+       ]
+      },
+      {
+       "name": "u32",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        0,
+        1,
+        4294967295,
+        70000
+       ],
+       "raw": [
+        0,
+        1,
+        4294967295,
+        70000
+       ]
+      },
+      {
+       "name": "i32",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        -2147483648,
+        2147483647,
+        -1,
+        0
+       ],
+       "raw": [
+        -2147483648,
+        2147483647,
+        -1,
+        0
+       ]
+      },
+      {
+       "name": "u64",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        0,
+        1,
+        1099511627776,
+        9007199254740992
+       ],
+       "raw": [
+        0,
+        1,
+        1099511627776,
+        9007199254740992
+       ]
+      },
+      {
+       "name": "i64",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        0,
+        -1,
+        1099511627776,
+        -1099511627776
+       ],
+       "raw": [
+        0,
+        -1,
+        1099511627776,
+        -1099511627776
+       ]
+      },
+      {
+       "name": "f32",
+       "unit": "",
+       "comment": "",
+       "kind": "float",
+       "samples": [
+        1.5,
+        -2.25,
+        0.0,
+        10000000000.0
+       ],
+       "raw": [
+        1.5,
+        -2.25,
+        0.0,
+        10000000000.0
+       ]
+      },
+      {
+       "name": "f64",
+       "unit": "",
+       "comment": "",
+       "kind": "float",
+       "samples": [
+        1.5,
+        -2.25,
+        0.0,
+        1e+100
+       ],
+       "raw": [
+        1.5,
+        -2.25,
+        0.0,
+        1e+100
+       ]
+      },
+      {
+       "name": "str",
+       "unit": "",
+       "comment": "",
+       "kind": "text",
+       "samples": [
+        "abc",
+        "",
+        "text",
+        "de"
+       ],
+       "raw": [
+        "abc",
+        "",
+        "text",
+        "de"
+       ]
+      },
+      {
+       "name": "bytes",
+       "unit": "",
+       "comment": "",
+       "kind": "bytes",
+       "samples": [
+        "010203",
+        "040506",
+        "070809",
+        "0a0b0c"
+       ],
+       "raw": [
+        "010203",
+        "040506",
+        "070809",
+        "0a0b0c"
+       ]
+      },
+      {
+       "name": "engine_speed_filtered_and_averaged_over_10_cycles",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "raw": [
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    }
+   ],
+   "start_time_ns": 315532800000000000,
+   "author": "huibing"
+  },
+  {
+   "file": "conversions_330.mdf",
+   "version": "3.30",
+   "groups": [
+    {
+     "index": 0,
+     "cycles": 4,
+     "comment": "channel conversions",
+     "master_name": "time",
+     "master": [
+      0.0,
+      1.0,
+      2.0,
+      3.0
+     ],
+     "channels": [
+      {
+       "name": "lin",
+       "unit": "V",
+       "comment": "",
+       "kind": "float",
+       "samples": [
+        10.0,
+        10.5,
+        11.0,
+        11.5
+       ],
+       "raw": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "name": "rat",
+       "unit": "",
+       "comment": "",
+       "kind": "float",
+       "samples": [
+        3.0,
+        3.0,
+        3.6666666666666665,
+        4.5
+       ],
+       "raw": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "name": "tab",
+       "unit": "",
+       "comment": "",
+       "kind": "float",
+       "samples": [
+        0.0,
+        10.0,
+        100.0,
+        100.0
+       ],
+       "raw": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "name": "tabi",
+       "unit": "",
+       "comment": "",
+       "kind": "float",
+       "samples": [
+        0.0,
+        10.0,
+        20.0,
+        30.0
+       ],
+       "raw": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "name": "alg",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        1,
+        4,
+        7,
+        10
+       ],
+       "raw": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "start_time_ns": 315532800000000000,
+   "author": "huibing"
+  },
+  {
+   "file": "header_300.mdf",
+   "version": "3.00",
+   "groups": [
+    {
+     "index": 0,
+     "cycles": 3,
+     "comment": "mdf 3.00 fixture",
+     "master_name": "time",
+     "master": [
+      0.0,
+      1.0,
+      2.0
+     ],
+     "channels": [
+      {
+       "name": "value",
+       "unit": "m",
+       "comment": "",
+       "kind": "float",
+       "samples": [
+        1.0,
+        2.0,
+        3.0
+       ],
+       "raw": [
+        1.0,
+        2.0,
+        3.0
+       ]
+      },
+      {
+       "name": "flag",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        1,
+        2,
+        3
+       ],
+       "raw": [
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "author": "huibing"
+  },
+  {
+   "file": "multidg_330.mdf",
+   "version": "3.30",
+   "groups": [
+    {
+     "index": 0,
+     "cycles": 3,
+     "comment": "group for fast",
+     "master_name": "time",
+     "master": [
+      0.0,
+      0.1,
+      0.2
+     ],
+     "channels": [
+      {
+       "name": "fast",
+       "unit": "m/s",
+       "comment": "",
+       "kind": "float",
+       "samples": [
+        0.0,
+        0.1,
+        0.2
+       ],
+       "raw": [
+        0.0,
+        0.1,
+        0.2
+       ]
+      }
+     ]
+    },
+    {
+     "index": 1,
+     "cycles": 2,
+     "comment": "group for slow",
+     "master_name": "time",
+     "master": [
+      0.0,
+      1.0
+     ],
+     "channels": [
+      {
+       "name": "slow",
+       "unit": "m/s",
+       "comment": "",
+       "kind": "float",
+       "samples": [
+        0.0,
+        1.0
+       ],
+       "raw": [
+        0.0,
+        1.0
+       ]
+      }
+     ]
+    },
+    {
+     "index": 2,
+     "cycles": 1,
+     "comment": "group for single",
+     "master_name": "time",
+     "master": [
+      0.0
+     ],
+     "channels": [
+      {
+       "name": "single",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        7
+       ],
+       "raw": [
+        7
+       ]
+      }
+     ]
+    }
+   ],
+   "start_time_ns": 315532800000000000,
+   "author": "huibing"
+  },
+  {
+   "file": "motorola_330.mdf",
+   "version": "3.30",
+   "groups": [
+    {
+     "index": 0,
+     "cycles": 4,
+     "comment": "big endian channels",
+     "master_name": "time",
+     "master": [
+      0.0,
+      1.0,
+      2.0,
+      3.0
+     ],
+     "channels": [
+      {
+       "name": "be_u16",
+       "unit": "V",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "raw": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "name": "be_i16",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        -1,
+        -2,
+        3,
+        4
+       ],
+       "raw": [
+        -1,
+        -2,
+        3,
+        4
+       ]
+      },
+      {
+       "name": "be_u32",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "raw": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "name": "be_f32",
+       "unit": "",
+       "comment": "",
+       "kind": "float",
+       "samples": [
+        1.5,
+        2.5,
+        3.5,
+        4.5
+       ],
+       "raw": [
+        1.5,
+        2.5,
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "name": "be_f64",
+       "unit": "",
+       "comment": "",
+       "kind": "float",
+       "samples": [
+        1.5,
+        2.5,
+        3.5,
+        4.5
+       ],
+       "raw": [
+        1.5,
+        2.5,
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "name": "le_u16",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "raw": [
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    }
+   ],
+   "start_time_ns": 315532800000000000,
+   "author": "huibing"
+  },
+  {
+   "file": "bitfields_330.mdf",
+   "version": "3.30",
+   "groups": [
+    {
+     "index": 0,
+     "cycles": 4,
+     "comment": "",
+     "master_name": "time",
+     "master": [
+      0.0,
+      0.5,
+      1.0,
+      1.5
+     ],
+     "channels": [
+      {
+       "name": "flag_a",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        1,
+        0,
+        1,
+        0
+       ],
+       "raw": [
+        1,
+        0,
+        1,
+        0
+       ]
+      },
+      {
+       "name": "flag_b",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        5,
+        2,
+        7,
+        1
+       ],
+       "raw": [
+        5,
+        2,
+        7,
+        1
+       ]
+      },
+      {
+       "name": "nibble",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        10,
+        5,
+        15,
+        0
+       ],
+       "raw": [
+        10,
+        5,
+        15,
+        0
+       ]
+      },
+      {
+       "name": "u12",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        291,
+        4095,
+        0,
+        2748
+       ],
+       "raw": [
+        291,
+        4095,
+        0,
+        2748
+       ]
+      },
+      {
+       "name": "i4",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        -1,
+        7,
+        -8,
+        0
+       ],
+       "raw": [
+        -1,
+        7,
+        -8,
+        0
+       ]
+      },
+      {
+       "name": "be_u8",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        17,
+        34,
+        51,
+        0
+       ],
+       "raw": [
+        17,
+        34,
+        51,
+        0
+       ]
+      },
+      {
+       "name": "be_u16",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        4660,
+        65535,
+        1,
+        32768
+       ],
+       "raw": [
+        4660,
+        65535,
+        1,
+        32768
+       ]
+      }
+     ]
+    }
+   ],
+   "start_time_ns": 1580526245000000000,
+   "author": "mdf3_parse fixtures"
+  },
+  {
+   "file": "unsorted_330.mdf",
+   "version": "3.30",
+   "groups": [
+    {
+     "index": 0,
+     "cycles": 3,
+     "comment": "",
+     "master_name": "time",
+     "master": [
+      0.0,
+      1.0,
+      2.0
+     ],
+     "channels": [
+      {
+       "name": "a_u16",
+       "unit": "",
+       "comment": "",
+       "kind": "int",
+       "samples": [
+        10,
+        20,
+        30
+       ],
+       "raw": [
+        10,
+        20,
+        30
+       ]
+      }
+     ]
+    },
+    {
+     "index": 1,
+     "cycles": 2,
+     "comment": "",
+     "master_name": "time",
+     "master": [
+      0.0,
+      1.0
+     ],
+     "channels": [
+      {
+       "name": "b_f32",
+       "unit": "",
+       "comment": "",
+       "kind": "float",
+       "samples": [
+        1.5,
+        2.5
+       ],
+       "raw": [
+        1.5,
+        2.5
+       ]
+      }
+     ]
+    }
+   ],
+   "start_time_ns": 1580526245000000000,
+   "author": "mdf3_parse fixtures"
+  },
+  {
+   "file": "conversions_extra_330.mdf",
+   "version": "3.30",
+   "groups": [
+    {
+     "index": 0,
+     "cycles": 4,
+     "comment": "",
+     "master_name": "time",
+     "master": [
+      1.0,
+      2.0,
+      3.0,
+      4.0
+     ],
+     "channels": [
+      {
+       "name": "poly",
+       "unit": "V",
+       "comment": "",
+       "kind": "float",
+       "samples": [
+        2.0,
+        4.0,
+        6.0,
+        8.0
+       ],
+       "raw": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "name": "poly_long",
+       "unit": "",
+       "comment": "",
+       "kind": "float",
+       "samples": [
+        -1.3548387096774193,
+        -1.3571428571428572,
+        -1.36,
+        -1.3636363636363635
+       ],
+       "raw": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "name": "rat",
+       "unit": "",
+       "comment": "",
+       "kind": "float",
+       "samples": [
+        3.0,
+        3.6666666666666665,
+        4.5,
+        5.4
+       ],
+       "raw": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "name": "expo",
+       "unit": "",
+       "comment": "",
+       "kind": "float",
+       "samples": [
+        2.718281828459045,
+        7.38905609893065,
+        20.085536923187668,
+        54.598150033144236
+       ],
+       "raw": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "name": "logh",
+       "unit": "",
+       "comment": "",
+       "kind": "float",
+       "samples": [
+        0.0,
+        0.6931471805599453,
+        1.0986122886681098,
+        1.3862943611198906
+       ],
+       "raw": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "name": "tabi",
+       "unit": "km/h",
+       "comment": "",
+       "kind": "float",
+       "samples": [
+        10.0,
+        20.0,
+        30.0,
+        40.0
+       ],
+       "raw": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "name": "formula",
+       "unit": "",
+       "comment": "",
+       "kind": "float",
+       "samples": [
+        2.5,
+        4.5,
+        6.5,
+        8.5
+       ],
+       "raw": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "name": "text",
+       "unit": "",
+       "comment": "",
+       "kind": "text",
+       "samples": [
+        "one",
+        "two",
+        "three",
+        ""
+       ],
+       "raw": [
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    }
+   ],
+   "start_time_ns": 1580526245000000000,
+   "author": "mdf3_parse fixtures"
+  }
+ ]
+}
